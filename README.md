@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.0**](https://github.com/yumorgan34-netizen/The-House-of-Tesla-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/The-House-of-Tesla-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/The-House-of-Tesla-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.1**](https://github.com/yumorgan34-netizen/The-House-of-Tesla-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/The-House-of-Tesla-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/The-House-of-Tesla-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -23,8 +23,8 @@
 | **اللعبة** | The House of Tesla: Definitive Edition — بيت تسلا |
 | **المعرّف على Steam** | [2738230](https://store.steampowered.com/app/2738230) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.0 — 2026-12-17 |
-| **حجم الحزمة** | 50.4 م.ب |
+| **الإصدار** | v1.1 — 2026-12-22 |
+| **حجم الحزمة** | 50.6 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — ملفات ترجمة فقط |
 
 ## ما الذي يشمله
@@ -90,6 +90,10 @@
 - صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
 
 ## سجل التغييرات
+
+### v1.1 — 2026-12-22
+
+- إصلاح خطأ يظهر عند الضغط على «ثبّت التعريب» على بعض الأجهزة (رسالة عن جزء ناقص في البرنامج).
 
 ### v1.0 — 2026-12-17
 
